@@ -26,7 +26,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="mb-4 md:mb-0">
             <p className="text-gradient font-medium text-lg">Keshav Aggarwal</p>
-            <p className="text-sm text-muted-foreground">CS Student at TIET · Full-Stack Developer · ML Practitioner</p>
+            <p className="text-sm text-muted-foreground">B.E. COE Student at TIET · AI/ML & Research · Full-Stack Developer</p>
           </div>
           
           <div className="flex items-center space-x-6">

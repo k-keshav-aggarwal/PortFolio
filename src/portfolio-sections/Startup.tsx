@@ -16,8 +16,8 @@ const Startup = () => {
             </div>
             
             <div>
-              <h3 className="text-2xl font-semibold mb-2">EcoSort AI</h3>
-              <p className="text-primary mb-4">Founding Team and Frontend Developer Director</p>
+              <h3 className="text-2xl font-semibold mb-2">EcoSortAI</h3>
+              <p className="text-primary mb-4">Founding Team Member & Frontend Lead</p>
               
               <p className="mb-4">
                 As part of the founding team at EcoSortAI, I contribute to developing

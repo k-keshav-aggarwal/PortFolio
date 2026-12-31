@@ -1,7 +1,5 @@
-
-
 import { Button } from '@/portfolio-sections/ui/button';
-import { Coffee, BookOpen, Code } from 'lucide-react';
+import { Coffee, BookOpen, Code, Award, ShieldCheck } from 'lucide-react';
 
 const Introduction = () => {
   return (
@@ -14,10 +12,10 @@ const Introduction = () => {
         <div className="grid md:grid-cols-2 gap-16 items-center">
           <div>
             <p className="text-lg mb-6">
-              Hello! I'm Keshav Aggarwal, a Computer Science student at <strong className="text-foreground">Thapar Institute of Engineering and Technology (TIET)</strong>, Patiala. I have a strong passion for full-stack web development, machine learning, and applied AI. My coding journey began with HTML and CSS, and has since expanded to building production-ready architectures, deploying CNN models, and exploring the power of data-driven digital experiences.
+              Hello! I'm Keshav Aggarwal, a B.E. Computer Engineering (COE) undergraduate at <strong className="text-foreground">Thapar Institute of Engineering and Technology (TIET)</strong>, Patiala (Class of 2028) and a Student Research Intern at TIET's Center of Excellence in Data Science and AI (CoDSAI). My work spans leak-free AI/ML research, explainable computer vision, grounded RAG systems, pure-NumPy deep learning, normalized PostgreSQL backends, and React/Spring Boot web apps.
             </p>
             <p className="text-lg mb-6">
-              When I'm not studying or coding, you'll find me exploring technical books, participating in hackathons, or working on innovative side projects that bridge the gap between technology and real-world problem solving.
+              Seeking Summer 2027 internships in Software Engineering, AI/ML, Research, or Full-Stack/Backend Development. When I'm not shipping code or running experiments, you'll find me exploring technical books, building at hackathons, or working on practical side projects.
             </p>
             <Button asChild variant="outline" className="mt-4">
               <a href="#contact">Get In Touch</a>
@@ -29,23 +27,23 @@ const Introduction = () => {
             <ul className="space-y-4">
               <li className="flex items-start">
                 <span className="bg-primary/20 p-1 rounded mr-3 text-primary"><Code size={18} /></span>
-                <span>Third-year Computer Science student (CGPA: 8.9)</span>
+                <span>B.E. COE Year III · CGPA 8.90/10.0 · Year II AGPA 9.26/10.00</span>
               </li>
               <li className="flex items-start">
-                <span className="bg-primary/20 p-1 rounded mr-3 text-primary"><Code size={18} /></span>
-                <span>Full-Stack & Machine Learning Practitioner</span>
+                <span className="bg-primary/20 p-1 rounded mr-3 text-primary"><Award size={18} /></span>
+                <span>2× 1st Place — IEEE BIOS Hackathon (v1.0 & v2.0 Research Track)</span>
+              </li>
+              <li className="flex items-start">
+                <span className="bg-primary/20 p-1 rounded mr-3 text-primary"><ShieldCheck size={18} /></span>
+                <span>Creator, IP India Registered Design No. 502258-001 (2026)</span>
               </li>
               <li className="flex items-start">
                 <span className="bg-primary/20 p-1 rounded mr-3 text-primary"><Coffee size={18} /></span>
-                <span>Hackathon Winner & Tech Enthusiast</span>
+                <span>Research Intern (CoDSAI) · Ex-1M1B & IECS Intern</span>
               </li>
               <li className="flex items-start">
                 <span className="bg-primary/20 p-1 rounded mr-3 text-primary"><BookOpen size={18} /></span>
-                <span>Avid reader of tech & fiction books</span>
-              </li>
-              <li className="flex items-start">
-                <span className="bg-primary/20 p-1 rounded mr-3 text-primary"><BookOpen size={18} /></span>
-                <span>Hobbyist Writer</span>
+                <span>Avid reader & hobbyist mystery fiction writer</span>
               </li>
             </ul>
           </div>

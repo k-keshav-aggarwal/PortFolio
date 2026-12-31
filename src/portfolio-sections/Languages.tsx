@@ -8,7 +8,7 @@ const Languages = () => {
   const humanLanguages = [
     {
       name: "English",
-      proficiency: "Fluent",
+      proficiency: "Professional Working (Duolingo 129)",
       level: 88
     },
     {

@@ -1,35 +1,32 @@
-
-
-
 import { GraduationCap } from 'lucide-react';
 
 const Education = () => {
   const educationItems = [
     {
-      degree: "Bachelor of Technology — Computer Science Engineering",
+      degree: "Bachelor of Engineering (B.E.) — Computer Engineering (COE)",
       institution: "Thapar Institute of Engineering and Technology (TIET)",
-      period: "August 2024 – May 2028",
+      period: "August 2024 – May 2028 (Expected)",
       location: "Patiala, Punjab, India",
       bullets: [
-        "Year III (Just Commenced) · CGPA: 8.9 / 10.0",
-        "Achieved an AGPA of 9.26 / 10.00 during the second year.",
-        "Coursework: Data Structures & Algorithms, Machine Learning, DBMS, Operating Systems, Computer Networks"
+        "Year III · CGPA: 8.90 / 10.00",
+        "Achieved an Annual GPA (AGPA) of 9.26 / 10.00 during Year II.",
+        "Coursework: Data Structures & Algorithms, Machine Learning (UML501), DBMS, Operating Systems, Computer Networks, Object-Oriented Design, Discrete Mathematics, Software Engineering (UCS503), Conversational AI: Accelerated Data Science (UCS551)."
       ]
     },
     {
-      degree: "Senior Secondary (Science — PCM)",
+      degree: "Senior Secondary (CBSE Class XII, Science — PCM)",
       institution: "Rahul Public School",
-      period: "July 2022 – July 2024",
-      location: "Hisar, Haryana, India",
+      period: "July 2022 – May 2024",
+      location: "Delhi / Hisar, India",
       bullets: [
-        "Secured 94.7 percentile in JEE Mains.",
+        "Secured 94.71 percentile nationwide in JEE Mains 2024.",
         "Participated in various extracurricular activities."
       ]
     },
     {
       degree: "Matriculation (CBSE Class X)",
       institution: "OP Jindal Modern School",
-      period: "February 2009 – June 2022",
+      period: "February 2009 – August 2022",
       location: "Hisar, Haryana, India",
       bullets: [
         "Secured 89.2% in CBSE Class 10.",

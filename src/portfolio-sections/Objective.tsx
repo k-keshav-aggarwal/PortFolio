@@ -12,7 +12,7 @@ const Objective = () => {
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-xl mb-8">
             This portfolio serves as a comprehensive showcase of my skills, experiences, and 
-            projects as I navigate my journey through computer science education and web development,
+            projects as I navigate my journey through computer engineering education and web development,
             fueled by great coffee and inspired by books.
           </p>
           

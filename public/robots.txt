@@ -13,4 +13,4 @@ Allow: /
 User-agent: facebookexternalhit
 Allow: /
 
-Sitemap: https://ka-pf.vercel.app/sitemap.xml
+Sitemap: https://keshavaggarwal.me/sitemap.xml

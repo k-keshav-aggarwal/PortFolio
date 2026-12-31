@@ -1,16 +1,15 @@
-# Keshav Aggarwal - Portfolio Website
+# Keshav Aggarwal — Portfolio Website
 
 A modern, responsive portfolio website built with React, TypeScript, and Tailwind CSS.
 
-## 🚀 Features
+## Features
 
-- **Modern Design**: Clean, professional UI with smooth animations
-- **Responsive**: Optimized for all device sizes
-- **Fast**: Built with Vite for optimal performance
-- **Accessible**: Follows web accessibility best practices
-- **Type-Safe**: Built with TypeScript
+- **Modern Design**: Clean, dark-mode glassmorphism UI with smooth animations
+- **Category-Filtered Projects**: 16 featured projects linked directly to public GitHub repos and live demos, plus 6 additional published repositories
+- **Downloadable Resume**: Bundled 1-page PDF resume (`/resume.pdf`)
+- **Responsive & Type-Safe**: Built with React 18, TypeScript, Tailwind CSS, Radix UI, and Vite
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend**: React 18, TypeScript
 - **Styling**: Tailwind CSS, Radix UI Components
@@ -18,64 +17,36 @@ A modern, responsive portfolio website built with React, TypeScript, and Tailwin
 - **Icons**: Lucide React
 - **Routing**: React Router DOM
 
-## 📦 Installation
+## Development & Build
 
 ```bash
 npm install
-```
-
-## 🏃‍♂️ Development
-
-```bash
 npm run dev
-```
-
-## 🏗️ Build
-
-```bash
 npm run build
 ```
 
-## 📁 Project Structure
+Deploy the generated `dist/` folder to Vercel, Netlify, or any static host.
 
-```
+## Project Structure
+
+```text
 src/
-├── components/     # Reusable UI components
-├── pages/         # Page components
-├── assets/        # Static assets
-└── lib/           # Utility functions
+├── app-pages/          # Page components (Index, NotFound)
+├── portfolio-sections/ # Hero, About, Experience, Education, Skills, IP, Projects, Awards, etc.
+├── custom-hooks/       # Reusable hooks
+└── utility-functions/  # Helper utilities
 ```
 
-## 🧹 Cleanup Notes
+## Live Links
 
-This project has been cleaned of all backend dependencies and files:
-- Removed Firebase configuration and dependencies
-- Removed Next.js themes (replaced with simple theme detection)
-- Removed React Query (not needed for static portfolio)
-- Cleaned up unused backend files and directories
-
-The portfolio is now a clean, frontend-only application ready for deployment on any static hosting service.
-
-## 🚀 Deployment
-
-This project can be deployed to:
-- Vercel
-- Netlify
-- GitHub Pages
-- Any static hosting service
-
-Simply run `npm run build` and deploy the `dist` folder.
-
-## 🌐 Live Website
-
-- **Portfolio**: [https://ka-pf.vercel.app/](https://ka-pf.vercel.app/)
+- **Portfolio**: [https://keshavaggarwal.me/](https://keshavaggarwal.me/)
 - **GitHub**: [k-keshav-aggarwal](https://github.com/k-keshav-aggarwal)
 - **LinkedIn**: [agg-keshav](https://linkedin.com/in/agg-keshav)
 
-## 👨‍💻 About
+## About
 
-Official portfolio of **Keshav Aggarwal**, a Computer Science student at **Thapar Institute of Engineering and Technology (TIET)**, Patiala, India. Full-Stack Developer, AI/ML practitioner, and software enthusiast.
+Official portfolio of **Keshav Aggarwal**, B.E. Computer Engineering (COE) undergraduate at **Thapar Institute of Engineering and Technology (TIET)**, Patiala, India (2024–2028; CGPA 8.90/10.00, Year II AGPA 9.26/10.00).
 
-- 🎓 **Education**: B.Tech in Computer Science Engineering, Thapar Institute of Engineering and Technology (2024–2028)
-- 💻 **Core Stack**: React, TypeScript, Node.js, Tailwind CSS, Python, PostgreSQL
-- 🏆 **Achievements**: 1st Place at BIOS Hackathon v1.0, 1st Place at SYNAPSE Ideathon, CoDSAI Seed Funding Intern at TIET
+- **Research & Experience**: CoDSAI Seed-Funded Research Intern (TIET), 1M1B × AICTE × IBM SkillsBuild AI Intern, IECS Teaching & Lab Intern
+- **Core Stack**: Python, Java, TypeScript, React, Next.js, Node.js, Spring Boot, PostgreSQL, PyTorch, TensorFlow, DL4J, Docker
+- **Highlights**: 2× 1st Place at IEEE BIOS Hackathon (v1.0 & v2.0 Research Track), 1st Place at SYNAPSE Ideathon, Best Proposal at T-Sustainathon, IP India Registered Design No. 502258-001

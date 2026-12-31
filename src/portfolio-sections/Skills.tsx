@@ -2,61 +2,71 @@ import { Progress } from "@/portfolio-sections/ui/progress";
 
 const Skills = () => {
   const frontendSkills = [
-    { name: "React.js / Next.js", level: 82 },
-    { name: "Node.js / Express.js", level: 78 },
-    { name: "PostgreSQL / PL/pgSQL", level: 80 },
-    { name: "REST APIs", level: 85 },
+    { name: "React.js / Next.js", level: 85 },
+    { name: "Node.js / Express.js (v5)", level: 82 },
+    { name: "Java / Spring Boot / WebSockets", level: 78 },
+    { name: "PostgreSQL (3NF) / PL/pgSQL", level: 82 },
+    { name: "REST APIs / EJS", level: 85 },
     { name: "JavaScript / TypeScript", level: 85 },
-    { name: "HTML5 / CSS3", level: 90 },
-    { name: "Vite", level: 82 },
+    { name: "HTML5 / CSS3 / Tailwind CSS", level: 90 },
   ];
 
   const mlSkills = [
     { name: "Python", level: 90 },
-    { name: "Agentic AI & RAG Systems", level: 84 },
-    { name: "Scikit-learn", level: 82 },
-    { name: "Pandas / NumPy", level: 85 },
-    { name: "CNN (EfficientNet-B2)", level: 75 },
-    { name: "Random Forest / Gradient Boosting", level: 80 },
-    { name: "Grad-CAM (Explainable AI)", level: 74 },
-    { name: "SMOTE / Feature Engineering", level: 78 },
+    { name: "PyTorch / TensorFlow / Keras", level: 84 },
+    { name: "DeepLearning4J (DL4J) / Pure NumPy DNN", level: 78 },
+    { name: "Agentic AI & RAG Systems", level: 85 },
+    { name: "CNNs (MobileNetV2, EfficientNet, ResNet)", level: 82 },
+    { name: "Scikit-learn / Pandas / NumPy", level: 86 },
+    { name: "Anomaly Detection (iForest, VAE, Diffusion, LSTM-AE)", level: 78 },
+    { name: "Grad-CAM (XAI) / SHAP / RDKit", level: 76 },
   ];
 
   const devTools = [
     "Git",
     "GitHub",
+    "Docker",
+    "Linux / Bash",
     "Vercel",
     "VS Code",
     "Vite",
+    "LaTeX",
     "Arduino IDE",
     "SOLIDWORKS",
     "Autodesk Tinkercad",
-    "Prompt Engineering",
     "Chrome DevTools",
-    "ESLint",
-    "Prettier",
   ];
 
   const techLibraries = [
+    "PyTorch",
+    "TensorFlow / Keras",
+    "DL4J / ND4J",
+    "Scikit-learn",
+    "OpenCV",
     "Agentic AI",
     "RAG Systems",
-    "Scikit-learn",
+    "Grad-CAM",
+    "SHAP",
+    "RDKit",
+    "Q-Learning / DQN",
+    "SMOTE",
     "Pandas",
     "NumPy",
     "Matplotlib",
     "Seaborn",
-    "REST APIs",
     "PostgreSQL",
     "PL/pgSQL",
-    "Grad-CAM",
-    "SMOTE",
+    "WebSockets",
+    "REST APIs",
   ];
 
   const softSkills = [
     "System Design",
+    "Leak-Free Cross-Validation",
+    "Object-Oriented Design",
+    "UML & SRS Modeling",
+    "Multi-Agent Simulation",
     "Technical Presentations",
-    "Cross-functional Coordination",
-    "Stakeholder Communication",
     "Research & Team Leadership",
     "Prompt Engineering",
   ];
@@ -72,14 +82,14 @@ const Skills = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
           <div>
             <h3 className="text-lg sm:text-xl font-semibold mb-4 sm:mb-6">
-              Web & Backend Development
+              Web, Backend & Systems
             </h3>
             <div className="space-y-4 sm:space-y-6">
               {frontendSkills.map((skill) => (
                 <div key={skill.name}>
-                  <div className="flex justify-between mb-2">
+                  <div className="flex justify-between mb-2 gap-2">
                     <span className="text-sm sm:text-base">{skill.name}</span>
-                    <span className="text-primary text-sm sm:text-base">
+                    <span className="text-primary text-sm sm:text-base flex-shrink-0">
                       {skill.level}%
                     </span>
                   </div>
@@ -91,14 +101,14 @@ const Skills = () => {
 
           <div>
             <h3 className="text-lg sm:text-xl font-semibold mb-4 sm:mb-6 mt-8 lg:mt-0">
-              Data Science & Machine Learning
+              AI, Data Science & Machine Learning
             </h3>
             <div className="space-y-4 sm:space-y-6">
               {mlSkills.map((skill) => (
                 <div key={skill.name}>
-                  <div className="flex justify-between mb-2">
+                  <div className="flex justify-between mb-2 gap-2">
                     <span className="text-sm sm:text-base">{skill.name}</span>
-                    <span className="text-primary text-sm sm:text-base">
+                    <span className="text-primary text-sm sm:text-base flex-shrink-0">
                       {skill.level}%
                     </span>
                   </div>
@@ -112,7 +122,7 @@ const Skills = () => {
         <div className="mt-12 sm:mt-16 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
           <div>
             <h3 className="text-lg sm:text-xl font-semibold mb-4 sm:mb-6">
-              Development Tools
+              Developer Tools & Hardware
             </h3>
             <div className="flex flex-wrap gap-2 sm:gap-3">
               {devTools.map((tech) => (
@@ -126,7 +136,7 @@ const Skills = () => {
             </div>
 
             <h3 className="text-lg sm:text-xl font-semibold mt-8 mb-4 sm:mb-6">
-              Technical Libraries & Engineering Tools
+              Technical Libraries & Frameworks
             </h3>
             <div className="flex flex-wrap gap-2 sm:gap-3">
               {techLibraries.map((tech) => (
@@ -142,7 +152,7 @@ const Skills = () => {
 
           <div>
             <h3 className="text-lg sm:text-xl font-semibold mb-4 sm:mb-6">
-              Professional Skills
+              Core Engineering & Research
             </h3>
             <div className="flex flex-wrap gap-2 sm:gap-3">
               {softSkills.map((skill) => (

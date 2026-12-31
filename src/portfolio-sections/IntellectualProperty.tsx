@@ -1,4 +1,4 @@
-import { ShieldCheck } from 'lucide-react';
+import { ShieldCheck, ExternalLink } from 'lucide-react';
 
 const IntellectualProperty = () => {
   return (
@@ -19,8 +19,8 @@ const IntellectualProperty = () => {
                   <h3 className="text-xl sm:text-2xl font-semibold">
                     A Refrigerator Defrost Water Collection System with Integrated Drain Valve
                   </h3>
-                  <span className="text-xs bg-white/10 px-2 py-1 rounded w-fit text-muted-foreground">
-                    2026
+                  <span className="text-xs bg-white/10 px-2.5 py-1 rounded w-fit text-muted-foreground">
+                    Issued Sep 4, 2026
                   </span>
                 </div>
 
@@ -28,7 +28,7 @@ const IntellectualProperty = () => {
                   Registered Industrial Design · Design Registration No. 502258-001
                 </p>
                 <p className="text-sm text-muted-foreground mb-4">
-                  Government of India (IP India)
+                  Patent Office, Government of India (IP India)
                 </p>
 
                 <div className="space-y-1.5 text-sm text-muted-foreground border-t border-white/10 pt-4 mb-4">
@@ -37,9 +37,19 @@ const IntellectualProperty = () => {
                   <p><span className="text-foreground font-medium">Jurisdiction:</span> Patent Office, Government of India (IP India)</p>
                 </div>
 
-                <p className="text-sm text-muted-foreground leading-relaxed">
-                  An engineering design innovation focused on refrigeration appliance efficiency, featuring an integrated drain valve mechanism combined with an ergonomic defrost water collection system.
+                <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+                  Integrates a manually operable lever/push-type polymer drain valve, an O-ring/gasket seal for leak-proof operation across thermal cycles, and an internal guide channel on a fixed single-door refrigerator tray—enabling clean defrost water drainage without unscrewing the tray above the compressor.
                 </p>
+
+                <a
+                  href="https://search.ipindia.gov.in/DesignSearch/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center text-sm text-primary hover:text-primary/80 transition-colors"
+                >
+                  <span>Verify on IP India Design Search</span>
+                  <ExternalLink size={14} className="ml-1.5" />
+                </a>
               </div>
             </div>
           </div>

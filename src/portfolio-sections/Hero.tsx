@@ -1,6 +1,5 @@
-
 import { Button } from "@/portfolio-sections/ui/button";
-import { ChevronDown, Code, Terminal, Coffee } from 'lucide-react';
+import { ChevronDown, Code, Terminal, Coffee, FileDown } from 'lucide-react';
 
 const GithubIcon = ({ size = 24 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
@@ -43,7 +42,7 @@ const Hero = () => {
             <span className="bg-primary/10 text-primary text-xs sm:text-sm py-1 px-2 rounded inline-block">dev</span>
           </h1>
           <h2 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold mt-3 sm:mt-4 text-muted-foreground animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            CS Student at <span className="text-foreground">TIET (Thapar)</span> · Full-Stack Developer · ML Practitioner
+            B.E. COE Student at <span className="text-foreground">TIET (Thapar)</span> · AI/ML & Research · Full-Stack Developer
           </h2>
           <div className="mt-4 sm:mt-6">
             <div className="font-mono text-xs sm:text-sm md:text-base text-muted-foreground bg-secondary/50 p-3 sm:p-4 rounded-md border border-accent/20 animate-fade-in overflow-x-auto" style={{ animationDelay: '0.3s' }}>
@@ -51,11 +50,17 @@ const Hero = () => {
             </div>
           </div>
           
-          <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 animate-fade-in items-center sm:items-start" style={{ animationDelay: '0.4s' }}>
+          <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 animate-fade-in items-center sm:items-start" style={{ animationDelay: '0.4s' }}>
             <Button asChild className="bg-primary hover:bg-primary/80 text-primary-foreground hover-glow w-full sm:w-auto touch-target">
               <a href="#projects">View My Projects</a>
             </Button>
             <Button asChild variant="outline" className="border-primary text-foreground hover:text-primary hover-lift w-full sm:w-auto touch-target">
+              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2">
+                <FileDown size={16} />
+                <span>Resume (1-Page PDF)</span>
+              </a>
+            </Button>
+            <Button asChild variant="ghost" className="text-foreground hover:text-primary hover:bg-primary/10 w-full sm:w-auto touch-target">
               <a href="#contact">Get In Touch</a>
             </Button>
           </div>

@@ -1,28 +1,16 @@
-
-
 import { Briefcase } from 'lucide-react';
 
 const WorkExperience = () => {
   const experiences = [
     {
-      title: "Student Intern – Center of Excellence in Data Science and AI (CoDSAI)",
+      title: "Student Research Intern — Center of Excellence in Data Science and AI (CoDSAI)",
       company: "Thapar Institute of Engineering & Technology (TIET)",
       period: "September 2025 – Present",
       location: "Patiala, India",
       bullets: [
-        "Seed Funding Research Project: AI-assisted Value Proposition for Stakeholders in Community Energy Sharing.",
-        "Selected as a Student Intern under the CoDSAI Seed Funding Program for a faculty-led research project on AI-assisted community energy sharing.",
-        "Developing AI-driven methods to analyze stakeholder value propositions and decision-support models for sustainable energy systems, collaborating with faculty on literature review and prototype development."
-      ]
-    },
-    {
-      title: "Teaching and Lab Intern",
-      company: "IECS (Management Infotech System)",
-      period: "May 2026 – July 2026",
-      location: "Hisar, India",
-      bullets: [
-        "Conducted hands-on laboratory sessions for 160+ students across multiple batches in Python, C, and Java, guiding students through coding exercises and practical implementations.",
-        "Explained programming concepts, resolved technical doubts, assisted with debugging, and provided one-on-one mentoring to strengthen students' problem-solving and coding skills."
+        "Selected under the CoDSAI Seed Funding Program (term through Sep 2027) for faculty-mentored research: AI-Assisted Value Proposition for Stakeholders in Community Energy Sharing.",
+        "Building multi-agent decision-support models, cooperative game-theory pricing mechanisms, and payoff formulations for peer-to-peer community microgrids.",
+        "Collaborating with faculty advisors on auction mechanism comparisons, simulation prototypes, and research manuscript preparation."
       ]
     },
     {
@@ -32,18 +20,28 @@ const WorkExperience = () => {
       location: "Remote, India",
       bullets: [
         "Completed AICTE-supported internship listed on the National Internship Portal, Ministry of Education (ID: INTERNSHIP_17828984086a44dee80acf6).",
-        "Applied Agentic AI systems and Retrieval-Augmented Generation (RAG) architectures to solve real-world problems aligned with UN SDGs.",
-        "Completed IBM SkillsBuild curriculum on foundational AI models, responsible AI use, and impact-driven solution design."
+        "Built GreenGrid AI, a grounded Retrieval-Augmented Generation (RAG) assistant aligned with UN SDG 7 answering clean-energy queries with exact section citations via TF-IDF retrieval and optional Claude API synthesis.",
+        "Completed IBM SkillsBuild curricula on foundational AI models, Agentic AI, responsible AI use, and impact-driven solution design."
       ]
     },
     {
-      title: "Research Development Team Lead",
+      title: "Teaching and Lab Intern",
+      company: "IECS Computer Education (Management Infotech System)",
+      period: "May 2026 – July 2026",
+      location: "Hisar, India",
+      bullets: [
+        "Conducted hands-on laboratory sessions for 160+ students across multiple cohorts in Python, C, and Java, covering OOP, memory layout, pointers, and practical implementations.",
+        "Explained core programming concepts, assisted with debugging and runtime-complexity reasoning, and provided 1-on-1 mentoring and code reviews."
+      ]
+    },
+    {
+      title: "Research Development Team Lead (Apprenticeship)",
       company: "Studifysuccess Pvt. Ltd.",
       period: "April 2025 – September 2025",
       location: "Remote, India",
       bullets: [
-        "Supervised 3–5 interns on weekly contact-mining and market research tasks; reviewed output, gave feedback, and consolidated findings into structured reports for the founding team.",
-        "Coordinated daily check-ins and tracked task completion across the research pipeline."
+        "Supervised 3–5 interns executing weekly market intelligence and B2B contact-mining pipelines; audited datasets and consolidated structured reports for founding executives.",
+        "Facilitated daily standups, tracked milestone deliverables, and mentored interns across the research pipeline."
       ]
     },
     {
@@ -52,7 +50,7 @@ const WorkExperience = () => {
       period: "September 2024 – September 2025",
       location: "Patiala, India",
       bullets: [
-        "Organised and co-delivered technical workshops for 200+ students; handled event logistics, speaker coordination, and session materials across a team of members.",
+        "Organized and co-delivered technical workshops and coding bootcamps for 200+ students across campus; handled event logistics, speaker coordination, and learning materials.",
         "Contributed to community content and student engagement initiatives throughout the academic year."
       ]
     },
@@ -62,8 +60,8 @@ const WorkExperience = () => {
       period: "January 2025 – Present",
       location: "Remote",
       bullets: [
-        "Design and develop websites for small businesses and individuals with custom solutions tailored to client needs.",
-        "Implement responsive designs and ensure cross-browser compatibility."
+        "Design and develop responsive websites and portfolio systems for small businesses and individuals using React, TypeScript, and Tailwind CSS.",
+        "Explore open-source frontend contributions as well as CAD/SOLIDWORKS and Tinkercad design prototypes."
       ]
     },
     {
@@ -72,7 +70,7 @@ const WorkExperience = () => {
       period: "December 2024 – January 2025",
       location: "Remote, India",
       bullets: [
-        "Drafted blog posts and articles by researching topics, creating outlines, and writing engaging content for the platform's audience."
+        "Researched topics, created structured outlines, and authored engaging educational blog posts and articles for the platform's audience."
       ]
     },
   ];

@@ -1,0 +1,206 @@
+%-------------------------
+% Keshav Aggarwal — 1-Page Resume (Dec 2026, ATS & Resume Worded Optimized)
+% Strictly 1 page | Zero ligatures | Clean Unicode | ~600–635 words | Fact-verified
+%-------------------------
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[letterpaper, top=0.38in, bottom=0.36in, left=0.45in, right=0.45in]{geometry}
+\usepackage{fontspec}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+% Disable ligatures (ff, ffi, fi, fl) so ATS parsers extract "EfficientNet" and "Office" cleanly
+\defaultfontfeatures{Ligatures=NoCommon}
+\setmainfont[Ligatures=NoCommon]{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf
+]
+\setmonofont[Ligatures=NoCommon]{lmmono10-regular.otf}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\linespread{0.99}
+
+\definecolor{NavyBlue}{RGB}{26,53,87}
+\definecolor{SlateGrey}{RGB}{80,90,105}
+
+\titleformat{\section}{
+  \vspace{-2.5pt}\scshape\raggedright\small\bfseries\color{NavyBlue}
+}{}{0em}{}[\color{NavyBlue}\titlerule \vspace{-3pt}]
+
+\newcommand{\resumeItem}[1]{\item\footnotesize{#1}}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\footnotesize #1} & \textit{\scriptsize\color{SlateGrey}#2} \\
+      \textit{\footnotesize #3} & \textit{\scriptsize\color{SlateGrey}#4} \\
+    \end{tabular*}\vspace{-1.5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+      \footnotesize #1 & \textit{\scriptsize\color{SlateGrey}#2} \\
+    \end{tabular*}\vspace{-1.5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.05in, label={}, itemsep=3.2pt, parsep=0pt, topsep=1.5pt, partopsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-0.5pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.14in, label=\scriptsize\textbullet, itemsep=1.2pt, parsep=0pt, topsep=1.2pt, partopsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\LARGE \scshape \bfseries \color{NavyBlue} Keshav Aggarwal} \\ \vspace{2pt}
+  {\footnotesize\textbf{\color{SlateGrey} Software Engineer · AI/ML \& Full-Stack}} \\ \vspace{2pt}
+  \scriptsize
+  Patiala, India \;\textbar\;
+  +91 98122 04392 \;\textbar\;
+  \href{mailto:ka9812204392@gmail.com}{ka9812204392@gmail.com} \;\textbar\;
+  \href{https://www.linkedin.com/in/agg-keshav/}{linkedin.com/in/agg-keshav} \;\textbar\;
+  \href{https://github.com/k-keshav-aggarwal}{github.com/k-keshav-aggarwal} \;\textbar\;
+  \href{https://keshavaggarwal.me}{keshavaggarwal.me}
+\end{center}
+\vspace{-4pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Thapar Institute of Engineering \& Technology (TIET)}{Aug 2024 – May 2028}
+    {B.E., Computer Engineering (COE) · CGPA: \textbf{8.90/10.00} · Year II AGPA: \textbf{9.26/10.00}}{Patiala, India}
+    \resumeItemListStart
+      \resumeItem{\textbf{Coursework:} Data Structures, Algorithms, Machine Learning, DBMS, Operating Systems, Networks, Software Engineering.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.05in, label={}, itemsep=1.4pt, parsep=0pt, topsep=1.5pt, partopsep=0pt]
+  \footnotesize{\item{
+    \textbf{Languages:} Python, Java, TypeScript, JavaScript, C, C++, SQL, PL/pgSQL, Bash, HTML, CSS \\
+    \textbf{AI/ML:} PyTorch, TensorFlow, DeepLearning4J, Scikit-learn, MobileNetV2, EfficientNet, Grad-CAM, RAG, Agentic AI, SHAP, NumPy \\
+    \textbf{Web/Systems:} React, Next.js, Node.js, Express.js, Spring Boot, PostgreSQL, REST APIs, WebSockets, Docker, Git, Linux, Vercel
+  }}
+\end{itemize}
+\vspace{-1pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Center of Excellence in Data Science and AI (CoDSAI), TIET}{Sep 2025 – Present}
+    {Student Research Intern}{Patiala, India}
+    \resumeItemListStart
+      \resumeItem{Modeled multi-agent decisions and cooperative game-theory pricing for peer-to-peer microgrids on a seed-funded project.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {1M1B · AICTE \& IBM SkillsBuild}{Jul 2026 – Sep 2026}
+    {AI for Sustainability Virtual Intern}{Remote, India}
+    \resumeItemListStart
+      \resumeItem{Developed \href{https://github.com/k-keshav-aggarwal/greengrid-rag}{\textbf{GreenGrid AI}}, a UN SDG 7 RAG assistant with TF-IDF citations and optional Claude API synthesis.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {IECS Computer Education}{May 2026 – Jul 2026}
+    {Teaching and Lab Intern}{Hisar, India}
+    \resumeItemListStart
+      \resumeItem{Taught \textbf{160+ students} in Python, C, and Java labs covering OOP, pointers, debugging, and code reviews.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Studifysuccess Pvt. Ltd.}{Apr 2025 – Sep 2025}
+    {Research Development Team Lead}{Remote, India}
+    \resumeItemListStart
+      \resumeItem{Directed \textbf{3–5 interns} on B2B research pipelines, auditing datasets and running daily standups for founders.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Microsoft Learn Student Chapter (MLSC), TIET}{Sep 2024 – Sep 2025}
+    {Executive Member}{Patiala, India}
+    \resumeItemListStart
+      \resumeItem{Led technical workshops and bootcamps for \textbf{200+ students}, managing logistics, scheduling, and speaker coordination.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\href{https://github.com/k-keshav-aggarwal/haryanvi-topic-classification}{\textbf{Haryanvi Topic Classification}} $|$ \emph{Python, NumPy, Scikit-learn, NLP}}{Nov 2026 – Dec 2026}
+    \resumeItemListStart
+      \resumeItem{Classified Haryanvi corpora with 6 ML models and a scratch NumPy DNN (gradient check \textbf{7.33e-09}); LinearSVC hit \textbf{64.90\% accuracy} (\textbf{0.9187 AUC}), DNN ran \textbf{12.9× faster}.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\href{https://github.com/Coffee-With-Bro/Coffee-With-Bro}{\textbf{Coffee With Bro — Offline ASL App}} $|$ \emph{React, Spring Boot, Java, DL4J, WebSockets}}{Aug 2026 – Dec 2026}
+    \resumeItemListStart
+      \resumeItem{Engineered a 36-class (A–Z, 0–9) local ASL app with SHA-256 checks, \textbf{38 tests}, \textbf{72/72} parity, and \textbf{11.86 ms p50} latency.}
+      \resumeItem{Eliminated random-split leakage (rejected 99.97\%); grouped 3,600-image test: \textbf{74.47\% accuracy}, \textbf{72.14\% macro-F1}, \textbf{92.77\% precision} @0.85.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\href{https://github.com/k-keshav-aggarwal/caiso-battery-anomaly-detection}{\textbf{CAISO Battery Anomaly Detection}} $|$ \emph{Python, PyTorch, Isolation Forest, VAE, LSTM-AE}}{Aug 2026 – Sep 2026}
+    \resumeItemListStart
+      \resumeItem{Implemented a two-stage anomaly detector on CAISO LMP prices for an IEEE paper; fixed 3 non-causal leaks, evaluated 5-seed Q-learning and DQN.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\href{https://github.com/k-keshav-aggarwal/malaria-detection-cnn-xai}{\textbf{Malaria Detection with XAI}} $|$ \emph{Python, TensorFlow, MobileNetV2, EfficientNet, Grad-CAM}}{Mar 2026 – Apr 2026}
+    \resumeItemListStart
+      \resumeItem{Benchmarked CNNs on \textbf{27,558} NIH images with Grad-CAM; MobileNetV2 achieved \textbf{94.60\% validation} and \textbf{96\% test accuracy} (\textbf{0.9903 AUC}, \textbf{97.83\% recall}).}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\href{https://github.com/k-keshav-aggarwal/thapar-olx}{\textbf{Thapar OLX — Campus Marketplace}} $|$ \emph{Node.js, Express 5, EJS, PostgreSQL, PL/pgSQL}}{Jan 2026 – Apr 2026}
+    \resumeItemListStart
+      \resumeItem{Architected a 3NF PostgreSQL marketplace with PL/pgSQL triggers, stored procedures, audit logs, ACID transactions, and RBAC.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Decentralized Energy Trading Platform} $|$ \emph{React, Next.js, System Design}}{Nov 2025}
+    \resumeItemListStart
+      \resumeItem{Delivered an agent-based P2P microgrid simulator with time-varying auction pricing in 24 hours, winning \textbf{1st Place} at IEEE BIOS Hackathon 1.0.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------INTELLECTUAL PROPERTY-----------
+\section{Intellectual Property}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Registered Industrial Design: Defrost Water Collection System}{Sep 2026}
+    {Reg. No. 502258-001 · Patent Office, Government of India (IP India) · Proprietor: TIET}{Patiala, India}
+    \resumeItemListStart
+      \resumeItem{Designed a polymer drain valve, O-ring seal, and guide channel for leak-free refrigerator defrost drainage without unscrewing the tray.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------AWARDS & CERTIFICATIONS-----------
+\section{Awards \& Certifications}
+\resumeItemListStart
+  \resumeItem{\textbf{Awards:} \textbf{1st Place}: IEEE BIOS 2.0 Research Track (Nov 2026), IEEE BIOS 1.0 (Nov 2025), SYNAPSE Ideathon (Feb 2025) \textbar{} \textbf{Best Proposal}: T-Sustainathon (Mar 2025) \textbar{} JEE Mains 2024: 94.71 Percentile.}
+  \resumeItem{\textbf{Certifications:} McKinsey.org Forward (Dec 2025) \textbar{} AICTE/1M1B (Sep 2026) \textbar{} IBM SkillsBuild AI (Aug 2026) \textbar{} Cisco Data Science (Mar 2026) \textbar{} Infosys Information Security (Mar 2026) \textbar{} Microsoft Learn (16 Paths, 70 Modules, 48 hrs).}
+\resumeItemListEnd
+
+\end{document}

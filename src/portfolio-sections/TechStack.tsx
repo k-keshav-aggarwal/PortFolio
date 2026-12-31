@@ -1,6 +1,3 @@
-
-
-
 import { Layers } from 'lucide-react';
 
 const TechStack = () => {
@@ -9,50 +6,52 @@ const TechStack = () => {
       name: "Frontend",
       technologies: [
         { name: "HTML5 / CSS3", level: "Advanced" },
-        { name: "JavaScript", level: "Intermediate" },
-        { name: "TypeScript", level: "Intermediate" },
+        { name: "JavaScript / TypeScript", level: "Intermediate" },
         { name: "React", level: "Intermediate" },
         { name: "Next.js", level: "Intermediate" },
         { name: "Tailwind CSS", level: "Advanced" },
+        { name: "EJS", level: "Intermediate" },
       ]
     },
     {
-      name: "Backend & Database",
+      name: "Backend & Databases",
       technologies: [
-        { name: "Node.js", level: "Intermediate" },
-        { name: "Express.js", level: "Intermediate" },
-        { name: "PostgreSQL", level: "Intermediate" },
+        { name: "Node.js / Express 5", level: "Intermediate" },
+        { name: "Java / Spring Boot", level: "Intermediate" },
+        { name: "WebSockets / REST APIs", level: "Intermediate" },
+        { name: "PostgreSQL (3NF)", level: "Intermediate" },
         { name: "PL/pgSQL", level: "Intermediate" },
-        { name: "REST APIs", level: "Intermediate" },
+        { name: "H2 Database", level: "Intermediate" },
       ]
     },
     {
-      name: "Data Science & ML",
+      name: "AI, ML & Data Science",
       technologies: [
         { name: "Python", level: "Advanced" },
-        { name: "Scikit-learn", level: "Intermediate" },
-        { name: "Pandas / NumPy", level: "Intermediate" },
-        { name: "EfficientNet-B2 / CNN", level: "Intermediate" },
-        { name: "Grad-CAM (XAI)", level: "Intermediate" },
-        { name: "Matplotlib / Seaborn", level: "Intermediate" },
+        { name: "PyTorch / TensorFlow", level: "Intermediate" },
+        { name: "DeepLearning4J (DL4J)", level: "Intermediate" },
+        { name: "Scikit-learn / OpenCV", level: "Intermediate" },
+        { name: "RAG / Agentic AI", level: "Intermediate" },
+        { name: "CNNs / Grad-CAM / SHAP", level: "Intermediate" },
       ]
     },
     {
-      name: "Tools & Others",
+      name: "Tools & Deployment",
       technologies: [
         { name: "Git / GitHub", level: "Intermediate" },
+        { name: "Docker / Linux", level: "Intermediate" },
+        { name: "Vite / Vercel", level: "Intermediate" },
         { name: "VS Code", level: "Advanced" },
-        { name: "Vite", level: "Intermediate" },
-        { name: "Vercel", level: "Intermediate" },
-        { name: "Figma", level: "Intermediate" },
+        { name: "LaTeX", level: "Intermediate" },
       ]
     },
     {
-      name: "Engineering Software",
+      name: "Engineering & Hardware",
       technologies: [
         { name: "SOLIDWORKS", level: "Intermediate" },
         { name: "Autodesk Tinkercad", level: "Intermediate" },
-        { name: "Arduino IDE", level: "Intermediate" },
+        { name: "Arduino IDE (Sensors/IoT)", level: "Intermediate" },
+        { name: "UML / SRS Modeling", level: "Intermediate" },
       ]
     },
   ];
